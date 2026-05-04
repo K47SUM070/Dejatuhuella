@@ -1,0 +1,14 @@
+
+> tienda-pueblo@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.14
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.54:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 11.2s
+ ○ Compiling /api/test ...
+ ✓ Compiled /api/test in 6.1s (283 modules)
+ GET /api/test 200 in 15314ms

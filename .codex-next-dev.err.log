@@ -1,0 +1,8 @@
+[MongoServerError: bad auth : authentication failed] {
+  errorLabelSet: [Set],
+  errorResponse: [Object],
+  ok: 0,
+  code: 8000,
+  codeName: 'AtlasError',
+  connectionGeneration: 0
+}

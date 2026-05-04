@@ -7,14 +7,19 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "sync:ideas": "node scripts/sync-ideas-assets.mjs"
+    "sync:ideas": "node scripts/sync-ideas-assets.mjs",
+    "create:admin": "node --experimental-strip-types scripts/create-admin.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
+    "bcryptjs": "^3.0.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.38.0",
+    "jose": "^6.2.3",
     "lucide-react": "^1.7.0",
+    "mongodb": "^7.1.1",
+    "mongoose": "^9.4.1",
     "next": "^15.5.14",
     "react": "19.2.4",
     "react-dom": "19.2.4",
