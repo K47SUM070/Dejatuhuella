@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { ArrowRight, ShieldCheck, UserRound } from "lucide-react";
 
 import { LogoutButton } from "@/components/auth/logout-button";
+import { ProductAdminPanel } from "@/components/admin/product-admin-panel";
 import { Container } from "@/components/layout/container";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -20,6 +21,8 @@ export default async function DashboardPage() {
   if (!user) {
     redirect("/login");
   }
+
+  const isAdmin = user.role === "admin";
 
   return (
     <Container className="py-10 sm:py-12">
@@ -104,6 +107,24 @@ export default async function DashboardPage() {
             </CardContent>
           </Card>
         </div>
+      </div>
+
+      <div className="mt-8">
+        {isAdmin ? (
+          <ProductAdminPanel />
+        ) : (
+          <Card>
+            <CardContent className="space-y-3">
+              <h3 className="font-display text-2xl text-white">
+                Panel de productos
+              </h3>
+              <p className="text-sm text-stone-300">
+                Esta cuenta no tiene permisos de administrador para gestionar
+                productos.
+              </p>
+            </CardContent>
+          </Card>
+        )}
       </div>
     </Container>
   );
