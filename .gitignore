@@ -1,7 +1,14 @@
 node_modules
 .next
+
+# Variables locales y secretos
 .env
+.env.*
+!.env.example
+
+# Archivos del sistema y registros de desarrollo
 .DS_Store
+.codex-next-dev.*.log
 
 ideasnuevas/Imagenes/Instagram_files/
 ideasnuevas/Imagenes/*.html
